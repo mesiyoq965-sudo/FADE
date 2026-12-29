@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 310" role="img" aria-label="Fracture AP by seed"><rect width="950" height="310" rx="12" fill="#10293d"/>
+<text x="34" y="41" font-size="20" font-weight="700" fill="#7de3c5" font-family="Arial, Microsoft YaHei, sans-serif">FRACTURE AP50–95   /   %</text>
+<text x="678" y="40" font-size="15" font-weight="400" fill="#f9fbfe" font-family="Arial, Microsoft YaHei, sans-serif">3 seeds    /    3,986 images</text>
+<path stroke="#335064" d="M245.0 66v176"/>
+<text x="225.0" y="267" font-size="14" font-weight="400" fill="#b1c7d2" font-family="Arial, Microsoft YaHei, sans-serif">56.30</text>
+<path stroke="#335064" d="M371.5000000000108 66v176"/>
+<text x="351.5000000000108" y="267" font-size="14" font-weight="400" fill="#b1c7d2" font-family="Arial, Microsoft YaHei, sans-serif">56.35</text>
+<path stroke="#335064" d="M498.0000000000036 66v176"/>
+<text x="478.0000000000036" y="267" font-size="14" font-weight="400" fill="#b1c7d2" font-family="Arial, Microsoft YaHei, sans-serif">56.40</text>
+<path stroke="#335064" d="M624.5000000000143 66v176"/>
+<text x="604.5000000000143" y="267" font-size="14" font-weight="400" fill="#b1c7d2" font-family="Arial, Microsoft YaHei, sans-serif">56.45</text>
+<path stroke="#335064" d="M751.0000000000072 66v176"/>
+<text x="731.0000000000072" y="267" font-size="14" font-weight="400" fill="#b1c7d2" font-family="Arial, Microsoft YaHei, sans-serif">56.50</text>
+<text x="34" y="96" font-size="17" font-weight="400" fill="#c6dbe9" font-family="Arial, Microsoft YaHei, sans-serif">Prior calibration</text>
+<path stroke="#c6dbe9" stroke-width="2" d="M430.02911207053336 90 H586.2197156755112 M491.9860847547384 79v22"/>
+<circle cx="586.2197156755112" cy="90" r="4.8" fill="#c6dbe9"/>
+<circle cx="459.7094265181705" cy="90" r="4.8" fill="#c6dbe9"/>
+<circle cx="430.02911207053336" cy="90" r="4.8" fill="#c6dbe9"/>
+<text x="826" y="96" font-size="18" font-weight="700" fill="#c6dbe9" font-family="Arial, Microsoft YaHei, sans-serif">56.3976</text>
+<text x="34" y="138" font-size="17" font-weight="400" fill="#c6dbe9" font-family="Arial, Microsoft YaHei, sans-serif">Uniform vote</text>
+<path stroke="#c6dbe9" stroke-width="2" d="M426.7515511829271 132 H638.681460616295 M566.4503342275377 121v22"/>
+<circle cx="633.9179908834092" cy="132" r="4.8" fill="#c6dbe9"/>
+<circle cx="426.7515511829271" cy="132" r="4.8" fill="#c6dbe9"/>
+<circle cx="638.681460616295" cy="132" r="4.8" fill="#c6dbe9"/>
+<text x="826" y="138" font-size="18" font-weight="700" fill="#c6dbe9" font-family="Arial, Microsoft YaHei, sans-serif">56.4271</text>
+<text x="34" y="180" font-size="17" font-weight="700" fill="#7de3c5" font-family="Arial, Microsoft YaHei, sans-serif">Weighted vote</text>
+<path stroke="#7de3c5" stroke-width="2" d="M533.5446981553213 174 H674.1377742019681 M620.1255613975968 163v22"/>
+<circle cx="652.6942118355008" cy="174" r="4.8" fill="#7de3c5"/>
+<circle cx="533.5446981553213" cy="174" r="4.8" fill="#7de3c5"/>
+<circle cx="674.1377742019681" cy="174" r="4.8" fill="#7de3c5"/>
+<text x="826" y="180" font-size="18" font-weight="700" fill="#7de3c5" font-family="Arial, Microsoft YaHei, sans-serif">56.4483</text>
+<text x="34" y="222" font-size="17" font-weight="400" fill="#c6dbe9" font-family="Arial, Microsoft YaHei, sans-serif">Phase interaction</text>
+<path stroke="#c6dbe9" stroke-width="2" d="M299.1720107828638 216 H618.5213831794108 M496.2181097057745 205v22"/>
+<circle cx="618.5213831794108" cy="216" r="4.8" fill="#c6dbe9"/>
+<circle cx="299.1720107828638" cy="216" r="4.8" fill="#c6dbe9"/>
+<circle cx="570.9609351550489" cy="216" r="4.8" fill="#c6dbe9"/>
+<text x="826" y="222" font-size="18" font-weight="700" fill="#c6dbe9" font-family="Arial, Microsoft YaHei, sans-serif">56.3993</text>
+<text x="34" y="293" font-size="13" font-weight="400" fill="#b1c7d2" font-family="Arial, Microsoft YaHei, sans-serif">Dots show individual runs. Vertical markers show means. Original confidence order.</text>
+</svg>

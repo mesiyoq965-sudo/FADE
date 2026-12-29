@@ -1,0 +1,21 @@
+{
+  "seed": 0,
+  "device": "CUDA",
+  "images": 3986,
+  "boxes": 51563,
+  "columns": [
+    "x1",
+    "y1",
+    "x2",
+    "y2",
+    "score",
+    "class_id"
+  ],
+  "exact_equal": true,
+  "weights": {
+    "axis.json": "aebdc86aed308331a205c525da739ca04f757d811fca353d4f79365c27ad7501",
+    "detector.pt": "e8fa2102e20f3d8f02e76cfa97073622e8bf627b609834a7f7ba002605e5492d",
+    "phase.json": "87d2eacdcffc14406290c85da569b2a790690e0727fc050f1b0105ac83671fa3"
+  },
+  "archive_sha256": "9be999fd9a90d3b46a0762d3ca40de29a1c4cbf354213861547ea34deaeeb705"
+}

@@ -1,0 +1,10 @@
+ultralytics==8.3.29
+torch==2.6.0
+torchvision==0.21.0
+numpy>=1.26
+opencv-python>=4.9
+PyYAML>=6
+pillow>=10
+threadpoolctl>=3
+scipy>=1.11
+matplotlib>=3.8

@@ -1,0 +1,14 @@
+{
+  "train": {
+    "images": 14403,
+    "patients": 4263
+  },
+  "val": {
+    "images": 3986,
+    "patients": 1218
+  },
+  "test": {
+    "images": 1938,
+    "patients": 610
+  }
+}

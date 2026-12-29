@@ -1,0 +1,33 @@
+{
+  "order": "stable",
+  "unit": "percentage points",
+  "patients": 1218,
+  "repeats": 2000,
+  "seed": 39,
+  "weighted_minus_prior": {
+    "fracture": {
+      "percentiles_pp": [
+        -0.01493793936914493,
+        0.05126012538871165,
+        0.11924473803652384
+      ],
+      "positive": 0.9245
+    },
+    "text": {
+      "percentiles_pp": [
+        0.019607623480685323,
+        0.08011928167638294,
+        0.14041561682418188
+      ],
+      "positive": 0.996
+    },
+    "map50_95": {
+      "percentiles_pp": [
+        0.005369024530933487,
+        0.016387045184463923,
+        0.02740785825017273
+      ],
+      "positive": 1.0
+    }
+  }
+}
